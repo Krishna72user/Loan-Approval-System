@@ -48,7 +48,7 @@ with col2:
 
     married = st.checkbox("Married")
 
-if mid.button('Predict ',width='stretch',type='primary'):
+if st.button('Predict',width='stretch',type='primary'):
     marital = 'Married' if married else "Single"
     x = pd.DataFrame([{'Applicant_Income':app_income, 'Coapplicant_Income':coapp_income, 'Employment_Status':emp_status, 'Age':age,
        'Marital_Status':marital, 'Dependents':dependents, 'Credit_Score':credit_sc, 'Existing_Loans':exist_loans,
